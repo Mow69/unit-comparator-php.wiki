@@ -41,7 +41,7 @@ B->F
 /convert
 
 ```
-
+Données à envoyer
 {
   inUnit: "m2",
   outUnit: "km2",
@@ -49,20 +49,28 @@ B->F
 }
 ```
 
-/filterUnits
+```
+Données retournées
+{
+    "result": {
+        "convertedValue": 0.8
+    }
+}
 ```
 
+
+/filterUnits
+```
 {
-  [
-    {
-      inUnit: "m2",
-      outUnit: "km2"
-    },
-    {
-      inUnit: "CO2",
-      outUnit: "kWh"
-    },
-    ...
-  ]
+    "result": [
+        {
+            "inUnit": "m2",
+            "outUnit": "hectare"
+        },
+        {
+            "inUnit": "kW",
+            "outUnit": "kgCo2"
+        }
+    ]
 }
 ```
