@@ -12,7 +12,8 @@
 -> route que le Front utilise pour récupérer les paires de données à convertir
 
 - /convert
--> route pour que le Front utilise pour envoyer le nombre d'unités à convertir
+-> route pour que le Front utilise pour envoyer le nombre d'unités à convertir et récupérer le résultat du calcul
+-> route pour que le Back utilise pour récupérer le nombre d'unités à convertir (voire la nature des unités à convertir et le sens de conversion) et envoyer le résultat du calcul
 
 ##Formats des données échangées entre Front et Back
 ### ## US1
