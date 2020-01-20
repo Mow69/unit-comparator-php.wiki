@@ -29,19 +29,29 @@ F->B
 ```
 
 B->F
+```
+
 {
   result: 0,0005
 }
 
+```
+
 ### US2
 /convert
+
+```
+
 {
   inUnit: "m2",
   outUnit: "km2",
   valueToConvert: 5
 }
+```
 
 /filterUnits
+```
+
 {
   [
     {
@@ -55,4 +65,4 @@ B->F
     ...
   ]
 }
-
+```
