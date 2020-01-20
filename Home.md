@@ -19,9 +19,14 @@
 ### ## US1
 /convert
 F->B
+
+```
+
 {
   valueToConvert: 4
 }
+
+```
 
 B->F
 {
