@@ -9,7 +9,8 @@
 ## Formats des données échangées entre Front et Back
 ### US1
 /convert
-F->B
+
+Données à envoyer
 
 ```JavaScript
 
@@ -19,7 +20,7 @@ F->B
 
 ```
 
-B->F
+Données retournées
 ```JavaScript
 
 {
@@ -29,9 +30,9 @@ B->F
 ```
 
 ### US2
-/convert
+POST /convert
 
-Données à envoyer
+Données à envoyer dans le BODY
 
 ```JavaScript
 {
@@ -51,7 +52,7 @@ Données retournées
 ```
 
 
-/filterUnits
+GET /filterUnits?inUnit=aaa
 ```JavaScript
 {
     "result": [
@@ -66,3 +67,7 @@ Données retournées
     ]
 }
 ```
+|Parametre|Optionnel|Description|
+|---------|---------|-----------|
+|inUnit|Optionnel|Filtre sur les conertisseur ayant un entrée cette unitée|
+
