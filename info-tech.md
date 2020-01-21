@@ -37,7 +37,7 @@ Données à envoyer dans le BODY
 ```JavaScript
 {
   "inUnit": "m2",
-  "outUnit": "km2",
+  "outUnit": "hectare",
   "valueToConvert": 5
 }
 ```
