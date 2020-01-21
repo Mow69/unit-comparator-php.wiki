@@ -15,7 +15,7 @@ Données à envoyer
 ```JavaScript
 
 {
-  valueToConvert: 4
+  "valueToConvert": 4
 }
 
 ```
@@ -24,7 +24,7 @@ Données retournées
 ```JavaScript
 
 {
-  result: 0,0005
+  "result": 0,0005
 }
 
 ```
@@ -36,9 +36,9 @@ Données à envoyer dans le BODY
 
 ```JavaScript
 {
-  inUnit: "m2",
-  outUnit: "km2",
-  valueToConvert: 5
+  "inUnit": "m2",
+  "outUnit": "km2",
+  "valueToConvert": 5
 }
 ```
 
