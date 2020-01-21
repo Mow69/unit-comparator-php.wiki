@@ -8,7 +8,7 @@
 
 ## Formats des données échangées entre Front et Back
 ### US1
-/convert
+POST /convert
 
 Données à envoyer
 
