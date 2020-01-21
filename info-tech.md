@@ -81,11 +81,9 @@ GET /filterUnits?inUnit=aaa
 |US1 - US2 - US3|tester si chaque donnée récupérée n'est pas vide|
 |US1 - US2 - US3|tester si la donnée récupérée est bien un nombre (valueToConvert)|
 |US1 - US2 - US3|tester si la donnée récupérée est bien un nombre positif (valueToConvert)|
-|US1 - US2 - US3||
+|US1 - US2 - US3|tester si les données récupérées sont bien un couple valide d'unités à convertir (inUnit et outUnit)|
 
 ### Front
 |User Story|Test|
 |---------|-----------|
-|US1||
-|US3||
 |US1 - US2 - US3|tester si 200 <= code réponse de l'API < 400 |
