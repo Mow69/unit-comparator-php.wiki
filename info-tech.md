@@ -37,7 +37,7 @@ Données à envoyer dans le BODY
 ```JavaScript
 {
   "inUnit": "m2",
-  "outUnit": "hectare",
+  "outUnit": "km2",
   "valueToConvert": 5
 }
 ```
@@ -69,5 +69,25 @@ GET /filterUnits?inUnit=aaa
 ```
 |Parametre|Optionnel|Description|
 |---------|---------|-----------|
-|inUnit|Optionnel|Filtre sur les conertisseur ayant un entrée cette unitée|
+|inUnit|Optionnel|Filtre sur les convertisseurs ayant un entrée cette unitée|
 
+## Tests
+### Back
+|User Story|Test|
+|US1|tester si la donnée récupérée est bien une string (inUnit et outUnit)|
+|US3|tester si la donnée récupérée est bien une donnée présente dans la BDD (couple d'unités inUnit et outUnit)
+|
+|US1 - US2 - US3|tester si le contenu de la requête est correctement récupéré|
+|US1 - US2 - US3|tester si la donnée récupérée n'est pas vide|
+|US1 - US2 - US3|tester si la donnée récupérée est bien un nombre (valueToConvert)|
+|US1 - US2 - US3|tester si le contenu de la requête est correctement récupéré|
+
+### Front
+|User Story|Test|
+|US1||
+|US3|
+|
+|US1 - US2 - US3||
+|US1 - US2 - US3||
+|US1 - US2 - US3||
+|US1 - US2 - US3||
