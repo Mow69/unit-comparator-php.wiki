@@ -84,6 +84,42 @@ GET /unit
     ]
 }
 ```
+### US5
+GET /unit/1
+```JavaScript
+{
+    "result": [
+        {
+            "id": "1"
+        }
+    ]
+}
+```
+GET /unit/1
+```JavaScript
+{
+    "result": [
+        {
+            "id": "1"
+            "unit": "unité actuelle",
+            "definition": "definition actuelle",
+            "source": "source actuelle"
+        }
+    ]
+}
+```
+POST/unit/1
+```JavaScript
+{
+    "result": [
+        {
+            "id": "1"
+            "unit": "nouvelle unité",
+            "definition": "nouvelle definition",
+            "source": "nouvelle source"
+        }
+    ]
+}
 
 ## Tests
 ### Back
