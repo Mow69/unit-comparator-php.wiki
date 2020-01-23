@@ -50,7 +50,7 @@ Données retournées
     }
 }
 ```
-
+### US3
 GET /filterUnits
 ```JavaScript
 {
@@ -66,7 +66,7 @@ GET /filterUnits
     ]
 }
 ```
-
+### US4
 GET /unit
 ```JavaScript
 {
