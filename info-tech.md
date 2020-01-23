@@ -85,38 +85,33 @@ GET /unit
 }
 ```
 ### US5
+#### Requete 
 GET /unit/1
+
+#### Response Body
 ```JavaScript
 {
     "result": [
         {
             "id": "1"
-        }
-    ]
-}
-```
-GET /unit/1
-```JavaScript
-{
-    "result": [
-        {
-            "id": "1"
-            "unit": "unité actuelle",
+            "symbole": "unité actuelle",
             "definition": "definition actuelle",
-            "source": "source actuelle"
+            "source": "www.source-actuelle.com"
         }
     ]
 }
 ```
+
+
 POST/unit/1
 ```JavaScript
 {
-    "result": [
+    "unit": [
         {
             "id": "1"
-            "unit": "nouvelle unité",
+            "symbole": "nouvelle unité",
             "definition": "nouvelle definition",
-            "source": "nouvelle source"
+            "source": "www.source-nouvelle.com"
         }
     ]
 }
