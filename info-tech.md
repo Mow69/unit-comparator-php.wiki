@@ -51,7 +51,6 @@ Données retournées
 }
 ```
 
-
 GET /filterUnits
 ```JavaScript
 {
@@ -68,7 +67,7 @@ GET /filterUnits
 }
 ```
 
-GET /getSources
+GET /unit
 ```JavaScript
 {
     "result": [
