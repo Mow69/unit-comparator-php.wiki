@@ -52,7 +52,7 @@ Données retournées
 ```
 
 
-GET /filterUnits?inUnit=aaa
+GET /filterUnits
 ```JavaScript
 {
     "result": [
@@ -67,9 +67,24 @@ GET /filterUnits?inUnit=aaa
     ]
 }
 ```
-|Parametre|Optionnel|Description|
-|---------|---------|-----------|
-|inUnit|Optionnel|Filtre sur les convertisseurs ayant un entrée cette unitée|
+
+GET /getSources
+```JavaScript
+{
+    "result": [
+        {
+            "unit": "m2",
+            "definition": "uyguygugiugi",
+            "source": "ezaerazerztre"
+        },
+        {
+           "unit": "hectare",
+           "definition": "uyguygugiugi",
+           "source": "ezaerazerztre"
+        }
+    ]
+}
+```
 
 ## Tests
 ### Back
